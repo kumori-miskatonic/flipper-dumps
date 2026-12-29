@@ -1,0 +1,254 @@
+Filetype: IR signals file
+Version: 1
+# 
+name: Enter
+type: parsed
+protocol: NEC
+address: 71 00 00 00
+command: 5A 00 00 00
+# 
+name: On
+type: parsed
+protocol: NEC
+address: 71 00 00 00
+command: 4A 00 00 00
+# 
+name: TV_DVD_switch
+type: parsed
+protocol: NEC
+address: 71 00 00 00
+command: 69 00 00 00
+# 
+name: 1
+type: parsed
+protocol: NEC
+address: 71 00 00 00
+command: 41 00 00 00
+# 
+name: 2
+type: parsed
+protocol: NEC
+address: 71 00 00 00
+command: 42 00 00 00
+# 
+name: 3
+type: parsed
+protocol: NEC
+address: 71 00 00 00
+command: 43 00 00 00
+# 
+name: 4
+type: parsed
+protocol: NEC
+address: 71 00 00 00
+command: 44 00 00 00
+# 
+name: 5
+type: parsed
+protocol: NEC
+address: 71 00 00 00
+command: 45 00 00 00
+# 
+name: 6
+type: parsed
+protocol: NEC
+address: 71 00 00 00
+command: 46 00 00 00
+# 
+name: 7
+type: parsed
+protocol: NEC
+address: 71 00 00 00
+command: 47 00 00 00
+# 
+name: 8
+type: parsed
+protocol: NEC
+address: 71 00 00 00
+command: 48 00 00 00
+# 
+name: 9
+type: parsed
+protocol: NEC
+address: 71 00 00 00
+command: 49 00 00 00
+# 
+name: 0
+type: parsed
+protocol: NEC
+address: 71 00 00 00
+command: 40 00 00 00
+# 
+name: Open_Close
+type: parsed
+protocol: NEC
+address: 71 00 00 00
+command: 4B 00 00 00
+# 
+name: Sleep
+type: parsed
+protocol: NEC
+address: 71 00 00 00
+command: 6B 00 00 00
+# 
+name: CC
+type: parsed
+protocol: NEC
+address: 71 00 00 00
+command: 72 00 00 00
+# 
+name: Mute
+type: parsed
+protocol: NEC
+address: 71 00 00 00
+command: 6A 00 00 00
+# 
+name: Vol_up
+type: parsed
+protocol: NEC
+address: 71 00 00 00
+command: 59 00 00 00
+# 
+name: Vol_down
+type: parsed
+protocol: NEC
+address: 71 00 00 00
+command: 58 00 00 00
+# 
+name: Channel_up
+type: parsed
+protocol: NEC
+address: 71 00 00 00
+command: 56 00 00 00
+# 
+name: Channel_down
+type: parsed
+protocol: NEC
+address: 71 00 00 00
+command: 57 00 00 00
+# 
+name: Return
+type: parsed
+protocol: NEC
+address: 71 00 00 00
+command: 54 00 00 00
+# 
+name: Rev
+type: parsed
+protocol: NEC
+address: 71 00 00 00
+command: 63 00 00 00
+# 
+name: Play
+type: parsed
+protocol: NEC
+address: 71 00 00 00
+command: 60 00 00 00
+# 
+name: Fwd
+type: parsed
+protocol: NEC
+address: 71 00 00 00
+command: 62 00 00 00
+# 
+name: Back_skip
+type: parsed
+protocol: NEC
+address: 71 00 00 00
+command: 65 00 00 00
+# 
+name: Fwd_skip
+type: parsed
+protocol: NEC
+address: 71 00 00 00
+command: 64 00 00 00
+# 
+name: Stop
+type: parsed
+protocol: NEC
+address: 71 00 00 00
+command: 61 00 00 00
+# 
+name: Pause
+type: parsed
+protocol: NEC
+address: 71 00 00 00
+command: 68 00 00 00
+# 
+name: Back_slow
+type: parsed
+protocol: NEC
+address: 71 00 00 00
+command: 67 00 00 00
+# 
+name: Fwd_slow
+type: parsed
+protocol: NEC
+address: 71 00 00 00
+command: 66 00 00 00
+# 
+name: Play_mode
+type: parsed
+protocol: NEC
+address: 71 00 00 00
+command: 5B 00 00 00
+# 
+name: Jump
+type: parsed
+protocol: NEC
+address: 71 00 00 00
+command: 5D 00 00 00
+# 
+name: Rpt_AB
+type: parsed
+protocol: NEC
+address: 71 00 00 00
+command: 5E 00 00 00
+# 
+name: Top_menu
+type: parsed
+protocol: NEC
+address: 71 00 00 00
+command: 52 00 00 00
+# 
+name: Sub
+type: parsed
+protocol: NEC
+address: 71 00 00 00
+command: 50 00 00 00
+# 
+name: Audio
+type: parsed
+protocol: NEC
+address: 71 00 00 00
+command: 4E 00 00 00
+# 
+name: Angle
+type: parsed
+protocol: NEC
+address: 71 00 00 00
+command: 4F 00 00 00
+# 
+name: Menu_setup
+type: parsed
+protocol: NEC
+address: 71 00 00 00
+command: 53 00 00 00
+# 
+name: DVD_menu
+type: parsed
+protocol: NEC
+address: 71 00 00 00
+command: 55 00 00 00
+# 
+name: Cancel
+type: parsed
+protocol: NEC
+address: 71 00 00 00
+command: 4D 00 00 00
+# 
+name: Ch_rtn
+type: parsed
+protocol: NEC
+address: 71 00 00 00
+command: 5F 00 00 00
